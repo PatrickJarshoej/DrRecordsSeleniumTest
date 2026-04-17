@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SeleniumTestRecords", "SeleniumTestRecords\SeleniumTestRecords.csproj", "{3EE020DA-3721-4CFF-9C61-35405DFB4F91}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EE020DA-3721-4CFF-9C61-35405DFB4F91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EE020DA-3721-4CFF-9C61-35405DFB4F91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EE020DA-3721-4CFF-9C61-35405DFB4F91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EE020DA-3721-4CFF-9C61-35405DFB4F91}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {26E12097-80A8-42BA-BB9F-F13081C9C2DF}
+	EndGlobalSection
+EndGlobal
